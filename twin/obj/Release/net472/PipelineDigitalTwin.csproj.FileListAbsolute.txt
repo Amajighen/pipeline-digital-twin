@@ -1,0 +1,12 @@
+C:\Users\HP USER\Downloads\pipeline-digital-twin\pipeline-digital-twin\twin\bin\Release\net472\PipelineDigitalTwin.exe.config
+C:\Users\HP USER\Downloads\pipeline-digital-twin\pipeline-digital-twin\twin\bin\Release\net472\PipelineDigitalTwin.exe
+C:\Users\HP USER\Downloads\pipeline-digital-twin\pipeline-digital-twin\twin\bin\Release\net472\PipelineDigitalTwin.pdb
+C:\Users\HP USER\Downloads\pipeline-digital-twin\pipeline-digital-twin\twin\bin\Release\net472\NModbus4.dll
+C:\Users\HP USER\Downloads\pipeline-digital-twin\pipeline-digital-twin\twin\obj\Release\net472\PipelineDigitalTwin.csproj.AssemblyReference.cache
+C:\Users\HP USER\Downloads\pipeline-digital-twin\pipeline-digital-twin\twin\obj\Release\net472\PipelineDigitalTwin.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\HP USER\Downloads\pipeline-digital-twin\pipeline-digital-twin\twin\obj\Release\net472\PipelineDigitalTwin.AssemblyInfoInputs.cache
+C:\Users\HP USER\Downloads\pipeline-digital-twin\pipeline-digital-twin\twin\obj\Release\net472\PipelineDigitalTwin.AssemblyInfo.cs
+C:\Users\HP USER\Downloads\pipeline-digital-twin\pipeline-digital-twin\twin\obj\Release\net472\PipelineDigitalTwin.csproj.CoreCompileInputs.cache
+C:\Users\HP USER\Downloads\pipeline-digital-twin\pipeline-digital-twin\twin\obj\Release\net472\Pipeline.B30722E2.Up2Date
+C:\Users\HP USER\Downloads\pipeline-digital-twin\pipeline-digital-twin\twin\obj\Release\net472\PipelineDigitalTwin.exe
+C:\Users\HP USER\Downloads\pipeline-digital-twin\pipeline-digital-twin\twin\obj\Release\net472\PipelineDigitalTwin.pdb

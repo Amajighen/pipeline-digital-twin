@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "dgSpecHash": "MMd8iEvnZjQ=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\HP USER\\Downloads\\pipeline-digital-twin\\pipeline-digital-twin\\twin\\PipelineDigitalTwin.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\HP USER\\.nuget\\packages\\microsoft.netframework.referenceassemblies\\1.0.3\\microsoft.netframework.referenceassemblies.1.0.3.nupkg.sha512",
+    "C:\\Users\\HP USER\\.nuget\\packages\\microsoft.netframework.referenceassemblies.net472\\1.0.3\\microsoft.netframework.referenceassemblies.net472.1.0.3.nupkg.sha512",
+    "C:\\Users\\HP USER\\.nuget\\packages\\nmodbus4\\2.1.0\\nmodbus4.2.1.0.nupkg.sha512"
+  ],
+  "logs": []
+}
